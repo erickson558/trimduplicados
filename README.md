@@ -1,0 +1,3 @@
+# trimduplicados
+
+Proyecto trimduplicados.
